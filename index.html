@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BatSchedule 🦇</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="particles-js"></div>
+    <div id="main">
+      <div class="header">
+        <h1>Are you ready to save the world?</h1>
+      </div>
+
+      <div class="center">
+        <button id="ready">READY</button>
+      </div>
+
+      <div id="plans">
+        <div class="container">
+          <p>Write here what are you going to do...</p>
+          <input id="inputField" type="text" placeholder="Write a case" />
+          <button id="btn" type="submit">ENTER</button>
+
+          <ul class="toDoContainer"></ul>
+        </div>
+        <div class="center-count">
+          <p id="countdown"></p>
+        </div>
+
+        <div id="count">
+          <p class="time">How much time do you have?</p>
+          <input
+            type="text"
+            id="inputTime"
+            placeholder="Minutes for a case"
+            value
+          />
+          <button id="btnTime">START</button>
+        </div>
+      </div>
+      <div class="clear">
+        <button id="stop">Start a new day</button>
+      </div>
+    </div>
+    <audio
+      id="myAudio"
+      autoplay="autoplay"
+      loop="loop"
+      src="Christopher Drake - Carol of the Bells (Joker's Theme).mp3"
+      type="audio/mp3"
+    ></audio>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
